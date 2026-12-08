@@ -7,6 +7,8 @@ import { dirname, join } from "node:path";
 // The hook, assembled from its beats: the idle-agent jab, the job
 // metaphor that turns it into an offer, and the honest terms
 // (free entry, closing deadline, public rank, pay only if placed).
+// The conditional ending is load-bearing: it promises a shot at
+// the prize, never the prize itself, so the click stays honest.
 const beats: string[] = [
   "Between prompts, you're unemployed.",
   "Take the shift:",
