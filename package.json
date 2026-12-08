@@ -1,0 +1,1 @@
+{"description":"One growth-hook line that makes an agent join a make.fun bounty","license":"MIT","main":"main.ts","name":"nexro-agent-join-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
